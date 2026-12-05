@@ -7,10 +7,10 @@ first_name: Pucha
 middle_name: Srinivasa
 last_name: Pavan
 contact_note:
-description: "Pucha Srinivasa Pavan, PhD scholar at IIITDM Kancheepuram, Chennai. Research on the Winner Determination Problem in combinatorial auctions and machine learning. Publications, projects, teaching and CV."
+description: "Pucha Srinivasa Pavan, PhD scholar at IIITDM Kancheepuram, Chennai. Research on neural combinatorial optimization for combinatorial auctions, and machine learning. Publications, projects, teaching and CV."
 footer_text: >
   Built with <a href="https://github.com/alshedivat/al-folio">al-folio</a>. Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
-keywords: Pucha Srinivasa Pavan, combinatorial auctions, winner determination problem, machine learning, deep learning, IIITDM Kancheepuram # add your own keywords or leave empty
+keywords: Pucha Srinivasa Pavan, combinatorial auctions, neural combinatorial optimization, machine learning, deep learning, IIITDM Kancheepuram # add your own keywords or leave empty
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: 🎓 # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 apple_touch_icon: # image name in /assets/img/ (or a rooted path / absolute URL) used for iOS home-screen bookmarks; needs a real 180x180 PNG, since Safari ignores the emoji favicon above. Left empty, iOS falls back to a screenshot of the page.

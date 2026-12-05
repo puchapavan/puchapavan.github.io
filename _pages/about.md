@@ -25,7 +25,7 @@ latest_posts:
   enabled: false
 ---
 
-I'm a PhD scholar at IIITDM Kancheepuram, Chennai, working on the **Winner Determination Problem (WDP) in combinatorial auctions**.
+I'm a PhD scholar at IIITDM Kancheepuram, Chennai, working on **neural combinatorial optimization for combinatorial auctions**.
 
 I also work on applied machine learning for healthcare and distributed systems, including sleep apnea detection, cardiovascular risk prediction and federated learning for IoT networks.
 
@@ -50,7 +50,7 @@ Before my PhD, I worked as a software engineer at NEC and Capgemini, and as an A
     { "@type": "CollegeOrUniversity", "name": "University College of Engineering Kakinada, JNTUK" },
     { "@type": "CollegeOrUniversity", "name": "St. Ann's College of Engineering and Technology, Chirala" }
   ],
-  "knowsAbout": ["Combinatorial auctions", "Winner Determination Problem", "Machine learning", "Deep learning", "Federated learning"],
+  "knowsAbout": ["Combinatorial auctions", "Neural combinatorial optimization", "Machine learning", "Deep learning", "Federated learning"],
   "sameAs": [
     "https://www.linkedin.com/in/pucha",
     "https://github.com/puchapavan",
