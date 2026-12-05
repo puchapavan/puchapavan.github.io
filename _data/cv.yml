@@ -4,7 +4,7 @@ cv:
   email: srinivasapavan28@gmail.com
   location: Chennai, India
   image: ""
-  summary: PhD scholar working on the Winner Determination Problem in combinatorial auctions, with research in machine learning for healthcare and privacy-preserving distributed systems.
+  summary: PhD scholar working on neural combinatorial optimization for combinatorial auctions, with research in machine learning for healthcare and privacy-preserving distributed systems.
 
   social_networks:
     - network: GitHub
@@ -16,9 +16,9 @@ cv:
     Education:
       - institution: Indian Institute of Information Technology, Design and Manufacturing (IIITDM) Kancheepuram
         location: Chennai, India
-        area: Winner Determination Problem in Combinatorial Auctions
+        area: Neural Combinatorial Optimization for Combinatorial Auctions
         studyType: PhD
-        start_date: 2026-07
+        start_date: 2026-07-20
         end_date: present
 
       - institution: Andhra University
@@ -111,6 +111,8 @@ cv:
       - bullet: "**Quality Assurance and Institutional Reputation: A Focus on Accreditations and Rankings**, JNTUK (2025)"
       - bullet: "**Foundation of Data Science and its Applications**, GNIT (2025)"
       - bullet: "**Writing High-Impact Papers for Scopus and Web of Science Journals**, SRM (2025)"
+    Reviewing:
+      - bullet: "Reviewer, IEEE conference of the IEEE Madhya Pradesh Section (2026)"
     Professional Memberships:
       - bullet: "Life Member, International Association of Engineers (IAENG)"
       - bullet: "Member, Institute for Engineering Research and Publication (IFERP)"
