@@ -91,7 +91,7 @@ layout: default
             <div class="home-card">
               <h3>{{ item.title }}</h3>
               <p>{{ item.text }}</p>
-              <a class="home-link" href="{% if item.subject %}mailto:{{ site.data.socials.email }}?subject={{ item.subject | url_encode | replace: '+', '%20' }}{% else %}{{ item.url | relative_url }}{% endif %}">{{ item.action }}</a>
+              <a class="home-link" href="{{ mentorship.form | append: item.choice | replace: ' ', '+' | escape }}" target="_blank" rel="noopener">{{ item.action }}</a>
             </div>
           {% endfor %}
         </div>

@@ -1,16 +1,19 @@
 # Text for the section below the icons on the home page.
+# Each link opens the Google Form with its `choice` already selected, so `choice` must
+# match an answer of the form's "What do you need help with?" question word for word.
 mentorship:
   title: Learn with me
+  form: https://docs.google.com/forms/d/e/1FAIpQLSfIVpEaQ4Ueh04Z8Sneg2zYtDwMwy-eId9UXxxDf7t_0u_rrA/viewform?usp=pp_url&entry.1065046570=
   items:
     - title: 1-on-1 mentorship
       text: Personal guidance on core CSE subjects and planning your GATE preparation.
       action: Request a session
-      subject: 1-on-1 mentorship request
+      choice: 1-on-1 mentorship
     - title: Project and research guidance
       text: Help with choosing a topic, reading papers and planning the work.
       action: Discuss your project
-      subject: Project and research guidance
+      choice: Project and research guidance
     - title: Ask me a question
-      text: Stuck on a concept or a problem? Send it to me by email.
+      text: Stuck on a concept or a problem? Send it to me, and I will reply by email.
       action: Send a question
-      subject: Question for CS That Clicks
+      choice: A question about a concept or problem
