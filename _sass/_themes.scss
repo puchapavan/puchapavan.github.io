@@ -274,8 +274,7 @@ footer.fixed-bottom {
   border-radius: 8px;
   background: var(--global-card-bg-color);
 }
-.home-card h3,
-.home-channel h3 {
+.home-card h3 {
   margin: 0 0 0.5rem;
   font-size: 1.1rem;
   line-height: 1.35;
@@ -289,36 +288,6 @@ footer.fixed-bottom {
 }
 .home-link {
   font-weight: 500;
-}
-.home-channel {
-  display: grid;
-  gap: 1.5rem;
-  align-items: center;
-}
-.home-channel img {
-  display: block;
-  width: 100%;
-  height: auto;
-  border-radius: 8px;
-}
-.home-actions {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.75rem 1.25rem;
-  margin: 0;
-}
-.home-button {
-  padding: 0.45rem 1rem;
-  border-radius: 6px;
-  background: var(--global-theme-color);
-  color: var(--global-bg-color) !important;
-  font-weight: 500;
-}
-@media (min-width: 768px) {
-  .home-channel {
-    grid-template-columns: 1fr 1fr;
-  }
 }
 @media (max-width: 576px) {
   /* Keep all the social icons on one line on phones */

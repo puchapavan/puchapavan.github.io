@@ -1,14 +1,4 @@
-# Text for the sections below the icons on the home page.
-channel:
-  title: CS That Clicks
-  url: https://www.youtube.com/@csthatclicks
-  instagram: https://www.instagram.com/csthatclicks/
-  text: Short, clear videos on core CSE topics for GATE, with proofs, worked examples and the mistakes to avoid.
-  video:
-    title: "Two people in Chennai have the same number of hairs: the pigeonhole principle"
-    url: https://www.youtube.com/@csthatclicks
-    image: /assets/img/channel/pigeonhole-principle.jpg
-
+# Text for the section below the icons on the home page.
 mentorship:
   title: Learn with me
   items:

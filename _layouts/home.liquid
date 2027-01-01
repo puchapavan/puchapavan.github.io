@@ -2,7 +2,7 @@
 layout: default
 ---
 {% comment %}
-  Local layout: al_folio_core's about layout, plus the channel and mentorship sections below the
+  Local layout: al_folio_core's about layout, plus the mentorship section below the
   social icons. Edit their text in _data/home.yml.
 {% endcomment %}
 <div class="post">
@@ -79,24 +79,6 @@ layout: default
 
     <!-- Portfolio sections (this site only) -->
     <div class="home-sections">
-      {% assign channel = site.data.home.channel %}
-      <section>
-        <h2>{{ channel.title }}</h2>
-        <div class="home-channel">
-          <a href="{{ channel.video.url }}">
-            <img src="{{ channel.video.image | relative_url }}" alt="{{ channel.video.title }}" width="960" height="540" loading="lazy">
-          </a>
-          <div>
-            <h3>{{ channel.video.title }}</h3>
-            <p>{{ channel.text }}</p>
-            <p class="home-actions">
-              <a class="home-button" href="{{ channel.url }}?sub_confirmation=1">Subscribe on YouTube</a>
-              <a class="home-link" href="{{ channel.instagram }}">Follow on Instagram</a>
-            </p>
-          </div>
-        </div>
-      </section>
-
       {% assign mentorship = site.data.home.mentorship %}
       <section>
         <h2>{{ mentorship.title }}</h2>
