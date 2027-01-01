@@ -4,22 +4,9 @@ layout: default
 {% comment %}
   Local layout: al_folio_core's about layout, plus the mentorship section below the
   social icons. Edit the text in _data/home.yml.
-  The styles stay in this file because main.css keeps the same ?v= tag after Sass edits,
-  so returning visitors would get the new page with their old cached styles.
+  Styles are in _sass/_themes.scss.
 {% endcomment %}
 <div class="post">
-  <header class="post-header">
-    <h1 class="post-title">
-      {% if site.title == 'blank' %}
-        <span class="font-weight-bold">{{ site.first_name }}</span> {{ site.middle_name }}
-        {{ site.last_name }}
-      {% else %}
-        {{ site.title }}
-      {% endif %}
-    </h1>
-    <p class="desc">{{ page.subtitle }}</p>
-  </header>
-
   <article>
     {% if page.profile %}
       <div class="profile float-{% if page.profile.align == 'left' %}left{% else %}right{% endif %}">
@@ -44,7 +31,30 @@ layout: default
       </div>
     {% endif %}
 
-    <div class="clearfix">{{ content }}</div>
+    <div class="clearfix">
+      <header class="post-header">
+        <h1 class="post-title">
+          {% if site.title == 'blank' %}
+            <span class="font-weight-bold">{{ site.first_name }}</span> {{ site.middle_name }}
+            {{ site.last_name }}
+          {% else %}
+            {{ site.title }}
+          {% endif %}
+        </h1>
+        <p class="desc">{{ page.subtitle }}</p>
+      </header>
+
+      {{ content }}
+
+      <!-- Social -->
+      {% if page.social %}
+        <div class="social">
+          <div class="contact-icons">{% social_links %}</div>
+
+          <div class="contact-note">{{ site.contact_note }}</div>
+        </div>
+      {% endif %}
+    </div>
 
     <!-- News -->
     {% if page.announcements and page.announcements.enabled %}
@@ -68,15 +78,6 @@ layout: default
         <a href="{{ '/publications/' | relative_url }}" style="color: inherit">selected publications</a>
       </h2>
       {% include selected_papers.liquid %}
-    {% endif %}
-
-    <!-- Social -->
-    {% if page.social %}
-      <div class="social">
-        <div class="contact-icons">{% social_links %}</div>
-
-        <div class="contact-note">{{ site.contact_note }}</div>
-      </div>
     {% endif %}
 
     <!-- Portfolio sections (this site only) -->
@@ -105,51 +106,3 @@ layout: default
     {% endif %}
   </article>
 </div>
-
-<style>
-  .home-sections section {
-    margin-top: 3.5rem;
-  }
-  .home-sections h2 {
-    margin: 0 0 1.25rem;
-    font-size: 1.6rem;
-  }
-  .home-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
-    gap: 1rem;
-  }
-  .home-card {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    padding: 1.25rem;
-    border: 1px solid var(--global-divider-color);
-    border-radius: 8px;
-    background: var(--global-card-bg-color);
-  }
-  .home-card h3 {
-    margin: 0 0 0.5rem;
-    font-size: 1.1rem;
-    line-height: 1.35;
-  }
-  .home-card p {
-    margin-bottom: 1rem;
-    font-size: 0.95rem;
-  }
-  .home-card .home-link {
-    margin-top: auto;
-  }
-  .home-link {
-    font-weight: 500;
-  }
-  @media (max-width: 576px) {
-    /* Keep all the social icons on one line on phones */
-    .social .contact-icons {
-      font-size: 1.6rem !important;
-    }
-    .social .contact-icons a {
-      margin: 0 0.15rem;
-    }
-  }
-</style>

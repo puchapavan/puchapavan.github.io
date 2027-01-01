@@ -6,10 +6,10 @@
 
 :root {
   color-scheme: light;
-  --global-bg-color: #eef5f4;
+  --global-bg-color: #f5f8f7;
   --global-code-bg-color: #{v.$code-bg-color-light};
-  --global-text-color: #{v.$black-color};
-  --global-text-color-light: #{v.$grey-color};
+  --global-text-color: #14231f;
+  --global-text-color-light: #52645f;
   --global-theme-color: #0b6b6b;
   --global-hover-color: #0b6b6b;
   --global-hover-text-color: #{v.$white-color};
@@ -17,7 +17,9 @@
   --global-footer-text-color: var(--global-text-color);
   --global-footer-link-color: var(--global-theme-color);
   --global-distill-app-color: #{v.$grey-color};
-  --global-divider-color: rgba(0, 0, 0, 0.1);
+  --global-divider-color: #d5dfdc;
+  --site-button-bg: #0b6b6b;
+  --site-button-text: #ffffff;
   --global-card-bg-color: #{v.$white-color};
   --global-highlight-color: #{v.$red-color-dark};
   --global-back-to-top-bg-color: rgba(
@@ -76,19 +78,21 @@
 
 html[data-theme="dark"] {
   color-scheme: dark;
-  --global-bg-color: #{v.$grey-color-dark};
+  --global-bg-color: #0f1c1a;
   --global-code-bg-color: #{v.$code-bg-color-dark};
-  --global-text-color: #{v.$grey-color-light};
-  --global-text-color-light: #{v.$grey-color};
-  --global-theme-color: #4fc3c3;
-  --global-hover-color: #4fc3c3;
-  --global-hover-text-color: #{v.$white-color};
+  --global-text-color: #e8efec;
+  --global-text-color-light: #a3b5b0;
+  --global-theme-color: #62cfc6;
+  --global-hover-color: #62cfc6;
+  --global-hover-text-color: #0f1c1a;
   --global-footer-bg-color: var(--global-bg-color);
   --global-footer-text-color: var(--global-text-color);
   --global-footer-link-color: var(--global-theme-color);
   --global-distill-app-color: #{v.$grey-color-light};
-  --global-divider-color: #424246;
-  --global-card-bg-color: #{v.$grey-900};
+  --global-divider-color: #2b403c;
+  --site-button-bg: #ffb628;
+  --site-button-text: #14231f;
+  --global-card-bg-color: #172826;
   --global-back-to-top-bg-color: rgba(
     #{color.channel(v.$white-color, "red", v.$space: rgb)},
     #{color.channel(v.$white-color, "green", v.$space: rgb)},
@@ -207,47 +211,219 @@ html[data-theme-setting="light"] {
   color: var(--global-theme-color);
 }
 
-/* Home page: bio vertically centred beside the photo on wide screens */
-@media (min-width: 768px) {
-  article:has(> .profile) {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    column-gap: 2.5rem;
+/* Type: Poppins for headings (same as the CS That Clicks channel), Source Sans 3 for text */
+body {
+  font-family: "Source Sans 3", "Segoe UI", sans-serif;
+  font-size: 1.0625rem;
+  font-weight: 400;
+  line-height: 1.6;
+}
+body h1,
+body h2,
+body h3,
+body h4,
+body h5,
+body .navbar-brand {
+  font-family: "Poppins", "Segoe UI", sans-serif;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+body .post-title,
+body .post-title .font-weight-bold {
+  font-weight: 600;
+}
+body .post-header .post-title {
+  font-size: clamp(1.9rem, 4.5vw, 2.6rem);
+  line-height: 1.2;
+}
+body .post-header .desc,
+body .post-header .post-description {
+  color: var(--global-text-color-light);
+  font-size: 1.125rem;
+}
+body a:focus-visible,
+body button:focus-visible {
+  outline: 2px solid var(--global-theme-color);
+  outline-offset: 3px;
+}
+
+/* Header */
+body .navbar {
+  opacity: 1;
+}
+body .navbar-brand.title,
+body .navbar-brand.title span {
+  font-size: 1.05rem;
+  font-weight: 600;
+}
+body .navbar.navbar-light .navbar-nav .nav-item.active > .nav-link {
+  font-weight: 600;
+}
+@media (min-width: 576px) {
+  body .navbar.navbar-light .navbar-nav .nav-item.active > .nav-link {
+    box-shadow: 0 2px 0 var(--global-theme-color);
   }
+}
+
+/* Home page: name, bio and icons beside the photo */
+article:has(> .profile) {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.75rem 3.5rem;
+}
+article > .profile {
+  float: none !important;
+  width: 9rem;
+  margin: 0 !important;
+}
+article > .profile img {
+  border-radius: 16px !important;
+  box-shadow: none !important;
+}
+article:has(> .profile) > :not(.profile) {
+  width: 100%;
+}
+@media (min-width: 768px) {
   article > .profile {
     order: 2;
-    float: none !important;
     width: 30%;
-    margin: 0 !important;
   }
-  article > .clearfix {
+  article:has(> .profile) > .clearfix {
     order: 1;
     flex: 1;
+    width: auto;
   }
   article:has(> .profile) > :not(.profile):not(.clearfix) {
     order: 3;
-    width: 100%;
   }
 }
-
-/* Smaller social icons on the home page */
+.social {
+  text-align: left !important;
+}
 .social .contact-icons {
-  font-size: 2rem !important;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25rem 1.1rem;
+  font-size: 1.6rem !important;
 }
 .social .contact-icons a {
-  margin: 0 0.35rem;
+  margin: 0 !important;
 }
 
-/* Centre the text under the profile photo */
-.profile .more-info {
-  text-align: center;
+/* Home page: mentorship cards (_layouts/home.liquid) */
+.home-sections section {
+  margin-top: 2.5rem;
 }
-.profile .more-info p {
-  margin-bottom: 0.15rem;
+.home-sections h2 {
+  margin: 0 0 1.25rem;
+  font-size: 1.6rem;
+}
+.home-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+  gap: 1.25rem;
+}
+.home-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 1.5rem;
+  border: 1px solid var(--global-divider-color);
+  border-radius: 12px;
+  background: var(--global-card-bg-color);
+}
+.home-card h3 {
+  margin: 0 0 0.5rem;
+  font-size: 1.1rem;
+  line-height: 1.35;
+}
+.home-card p {
+  margin-bottom: 1.25rem;
+}
+.home-card .home-link {
+  margin-top: auto;
+  padding: 0.4rem 1rem;
+  border: 1px solid var(--global-theme-color);
+  border-radius: 8px;
+  font-weight: 600;
+}
+.home-card .home-link:hover {
+  background: var(--global-theme-color);
+  color: var(--global-bg-color);
+  text-decoration: none;
+}
+.home-card:first-child .home-link {
+  border-color: var(--site-button-bg);
+  background: var(--site-button-bg);
+  color: var(--site-button-text);
+}
+.home-card:first-child .home-link:hover {
+  filter: brightness(1.08);
 }
 
-// Footer blends with the page: same background, divider line on top.
-footer.fixed-bottom {
+/* Cards on the Projects and CV pages */
+body .card {
+  border: 1px solid var(--global-divider-color);
+  border-radius: 12px;
+  box-shadow: none;
+}
+body .projects a:hover {
+  text-decoration: none;
+}
+body .projects .card {
+  transition: border-color 0.15s;
+}
+body .projects .card:hover {
+  border-color: var(--global-theme-color);
+}
+body .projects .card-title {
+  font-size: 1.2rem;
+  line-height: 1.35;
+}
+body .projects .card-text {
+  font-size: 1rem;
+}
+body .projects .card-body .row {
+  margin: 0 !important;
+}
+body .projects .github-icon,
+body .projects .github-icon .icon {
+  padding: 0;
+  margin: 0;
+}
+body .cv .card-title {
+  font-size: 1.3rem;
+}
+
+/* Publications */
+body .publications h2.bibliography {
+  color: var(--global-text-color-light);
+  font-size: 1.4rem;
+  text-align: left;
+}
+body .publications ol.bibliography li .title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+body .publications .links .btn {
+  padding: 0.2rem 0.8rem !important;
+  border-radius: 6px;
+  font-size: 0.85rem;
+}
+body #bibsearch {
+  border: 1px solid var(--global-divider-color);
+  border-radius: 8px;
+  background: var(--global-card-bg-color);
+  color: var(--global-text-color);
+}
+body #bibsearch::placeholder {
+  color: var(--global-text-color-light);
+}
+
+/* Footer: divider line on top */
+body > footer {
   border-top: 1px solid var(--global-divider-color);
 }

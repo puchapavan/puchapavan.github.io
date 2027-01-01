@@ -7,11 +7,7 @@ subtitle: PhD Scholar at <a href="https://www.iiitdm.ac.in/">IIITDM Kancheepuram
 profile:
   align: right
   image: profile-photo.jpg
-  image_circular: true
-  more_info: >
-    <p>PhD Scholar</p>
-    <p>IIITDM Kancheepuram</p>
-    <p>Chennai, India</p>
+  image_circular: false
 
 selected_papers: false
 social: true
