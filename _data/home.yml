@@ -3,6 +3,7 @@
 # match an answer of the form's "What do you need help with?" question word for word.
 mentorship:
   title: Learn with me
+  intro: I have taught Artificial Intelligence and ADSA to engineering students, in theory and lab, and guided their projects.
   form: https://docs.google.com/forms/d/e/1FAIpQLSfIVpEaQ4Ueh04Z8Sneg2zYtDwMwy-eId9UXxxDf7t_0u_rrA/viewform?usp=pp_url&entry.1065046570=
   items:
     - title: 1-on-1 mentorship
@@ -17,3 +18,10 @@ mentorship:
       text: Stuck on a concept or a problem? Send it to me, and I will reply by email.
       action: Send a question
       choice: A question about a concept or problem
+
+book:
+  title: Free book for ADSA students
+  text: A 76-page companion to Advanced Data Structures and Algorithms, with worked examples and practice questions. Prepared with Dr. Pandiri Venkatesh at IIITDM Kancheepuram.
+  cover: /assets/img/adsa-cover.jpg
+  file: /assets/pdf/teaching/ADSA_Students_Companion.pdf
+  action: Download the PDF

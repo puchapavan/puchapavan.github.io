@@ -2,7 +2,9 @@
 layout: page
 title: Smart Water Management for Agriculture
 description: Deep learning water-level detection, weather forecasting and drought early warning for farm fields, with SMS alerts.
-importance: 3
+importance: 2
+img: assets/img/projects/smart-water-cover.jpg
+result: 89.6% water-level and 80.7% drought accuracy
 github: https://github.com/puchapavan/Smart-Water-Management-for-Agriculture
 ---
 
@@ -28,10 +30,10 @@ A solo machine learning course project that helps farmers decide when to drain o
 
 **Results**
 
-| Module | Model | Result |
-| --- | --- | --- |
-| Water-level detection | MobileNetV3-Large | 89.6% accuracy, macro F1 0.79 (simple CNN: 80.5%) |
-| Drought early warning | LightGBM | 80.7% accuracy, 79.4% drought recall (baseline: 53.3%) |
+| Module                | Model             | Result                                                 |
+| --------------------- | ----------------- | ------------------------------------------------------ |
+| Water-level detection | MobileNetV3-Large | 89.6% accuracy, macro F1 0.79 (simple CNN: 80.5%)      |
+| Drought early warning | LightGBM          | 80.7% accuracy, 79.4% drought recall (baseline: 53.3%) |
 
 **Tools:** Python, deep learning (MobileNetV3 transfer learning), LightGBM, Open-Meteo API, Streamlit, Twilio / Fast2SMS.
 

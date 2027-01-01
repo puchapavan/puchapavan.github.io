@@ -86,14 +86,26 @@ layout: default
       {% assign mentorship = site.data.home.mentorship %}
       <section>
         <h2>{{ mentorship.title }}</h2>
+        <p>{{ mentorship.intro }}</p>
         <div class="home-grid">
           {% for item in mentorship.items %}
             <div class="home-card">
               <h3>{{ item.title }}</h3>
               <p>{{ item.text }}</p>
-              <a class="home-link" href="{{ mentorship.form | append: item.choice | replace: ' ', '+' | escape }}" target="_blank" rel="noopener">{{ item.action }}</a>
+              <a class="home-link" href="{{ mentorship.form | append: item.choice | replace: ' ', '+' | escape }}" target="_blank" rel="noopener">
+                {{- item.action -}}
+              </a>
             </div>
           {% endfor %}
+        </div>
+        {% assign book = site.data.home.book %}
+        <div class="home-card home-book">
+          <img src="{{ book.cover | relative_url }}" alt="Book cover" width="910" height="1287" loading="lazy">
+          <div>
+            <h3>{{ book.title }}</h3>
+            <p>{{ book.text }}</p>
+            <a class="home-link" href="{{ book.file | relative_url }}">{{ book.action }}</a>
+          </div>
         </div>
       </section>
     </div>
@@ -162,7 +174,7 @@ layout: default
     margin-top: 2rem;
   }
   .home-sections h2 {
-    margin: 0 0 1.25rem;
+    margin: 0 0 0.5rem;
     font-size: 1.6rem;
   }
   .home-grid {
@@ -190,6 +202,18 @@ layout: default
   }
   .home-card .home-link {
     margin-top: auto;
+  }
+  .home-book {
+    flex-direction: row;
+    align-items: center;
+    gap: 1.25rem;
+    margin-top: 1rem;
+  }
+  .home-book img {
+    flex: none;
+    width: 5.5rem;
+    height: auto;
+    border-radius: 4px;
   }
   .home-link {
     font-weight: 500;
