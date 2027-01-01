@@ -7,7 +7,7 @@ subtitle: PhD Scholar at <a href="https://www.iiitdm.ac.in/">IIITDM Kancheepuram
 profile:
   align: right
   image: profile-photo.jpg
-  image_circular: true
+  image_circular: false
 
 selected_papers: false
 social: true
