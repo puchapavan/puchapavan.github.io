@@ -13,7 +13,7 @@ You can do all of this in the browser on GitHub: open the file, click the pencil
 | Add a project | Create a file in `_projects/` (copy an existing one). `importance` sets the order |
 | Bio and photo | `_pages/about.md` and `assets/img/prof_pic.jpg` |
 | Experience, education, skills, certifications | `_data/cv.yml` |
-| Email, Scholar, GitHub, LinkedIn links | `_data/socials.yml` |
+| Email, Scholar, GitHub, LinkedIn, YouTube, Instagram links | `_data/socials.yml` |
 | Site colours | `_sass/_themes.scss` (`--global-theme-color`) |
 
 ## Run it locally (optional)

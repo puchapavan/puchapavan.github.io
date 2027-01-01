@@ -31,6 +31,8 @@ I also work on applied machine learning for healthcare and distributed systems, 
 
 Before my PhD, I worked as a software engineer at NEC and Capgemini, and as an Assistant Professor teaching Artificial Intelligence and Advanced Data Structures and Algorithms.
 
+I also run **CS That Clicks**, where I explain discrete mathematics for GATE CSE on [YouTube](https://www.youtube.com/@csthatclicks) and [Instagram](https://www.instagram.com/csthatclicks/).
+
 
 <script type="application/ld+json">
 {
@@ -54,7 +56,9 @@ Before my PhD, I worked as a software engineer at NEC and Capgemini, and as an A
   "sameAs": [
     "https://www.linkedin.com/in/pucha",
     "https://github.com/puchapavan",
-    "https://scholar.google.com/citations?user=Zz8nErcAAAAJ"
+    "https://scholar.google.com/citations?user=Zz8nErcAAAAJ",
+    "https://www.youtube.com/@csthatclicks",
+    "https://www.instagram.com/csthatclicks/"
   ]
 }
 </script>
