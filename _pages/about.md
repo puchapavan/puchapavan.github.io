@@ -8,10 +8,6 @@ profile:
   align: right
   image: profile-photo.jpg
   image_circular: true
-  more_info: >
-    <p>PhD Scholar</p>
-    <p>IIITDM Kancheepuram</p>
-    <p>Chennai, India</p>
 
 selected_papers: false
 social: true

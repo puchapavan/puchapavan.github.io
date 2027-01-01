@@ -8,18 +8,6 @@ layout: default
   so returning visitors would get the new page with their old cached styles.
 {% endcomment %}
 <div class="post">
-  <header class="post-header">
-    <h1 class="post-title">
-      {% if site.title == 'blank' %}
-        <span class="font-weight-bold">{{ site.first_name }}</span> {{ site.middle_name }}
-        {{ site.last_name }}
-      {% else %}
-        {{ site.title }}
-      {% endif %}
-    </h1>
-    <p class="desc">{{ page.subtitle }}</p>
-  </header>
-
   <article>
     {% if page.profile %}
       <div class="profile float-{% if page.profile.align == 'left' %}left{% else %}right{% endif %}">
@@ -44,7 +32,30 @@ layout: default
       </div>
     {% endif %}
 
-    <div class="clearfix">{{ content }}</div>
+    <div class="clearfix">
+      <header class="post-header">
+        <h1 class="post-title">
+          {% if site.title == 'blank' %}
+            <span class="font-weight-bold">{{ site.first_name }}</span> {{ site.middle_name }}
+            {{ site.last_name }}
+          {% else %}
+            {{ site.title }}
+          {% endif %}
+        </h1>
+        <p class="desc">{{ page.subtitle }}</p>
+      </header>
+
+      {{ content }}
+
+      <!-- Social -->
+      {% if page.social %}
+        <div class="social">
+          <div class="contact-icons">{% social_links %}</div>
+
+          <div class="contact-note">{{ site.contact_note }}</div>
+        </div>
+      {% endif %}
+    </div>
 
     <!-- News -->
     {% if page.announcements and page.announcements.enabled %}
@@ -68,15 +79,6 @@ layout: default
         <a href="{{ '/publications/' | relative_url }}" style="color: inherit">selected publications</a>
       </h2>
       {% include selected_papers.liquid %}
-    {% endif %}
-
-    <!-- Social -->
-    {% if page.social %}
-      <div class="social">
-        <div class="contact-icons">{% social_links %}</div>
-
-        <div class="contact-note">{{ site.contact_note }}</div>
-      </div>
     {% endif %}
 
     <!-- Portfolio sections (this site only) -->
@@ -107,8 +109,53 @@ layout: default
 </div>
 
 <style>
+  /* Name, bio and icons in one column, photo beside it (above it on phones) */
+  article:has(> .profile) {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1.5rem 3.5rem;
+  }
+  article > .profile {
+    float: none !important;
+    width: 9rem;
+    margin: 0 !important;
+  }
+  article > .clearfix,
+  article > .home-sections {
+    width: 100%;
+  }
+  .social {
+    text-align: left !important;
+  }
+  .social .contact-icons {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.25rem 1.1rem;
+    font-size: 1.6rem !important;
+  }
+  .social .contact-icons a {
+    margin: 0 !important;
+  }
+  @media (min-width: 768px) {
+    article > .profile {
+      order: 2;
+      width: 30%;
+    }
+    article > .clearfix {
+      order: 1;
+      flex: 1;
+      width: auto;
+    }
+    article > .home-sections {
+      order: 3;
+    }
+  }
+
+  /* Mentorship cards */
   .home-sections section {
-    margin-top: 3.5rem;
+    margin-top: 2rem;
   }
   .home-sections h2 {
     margin: 0 0 1.25rem;
@@ -142,14 +189,5 @@ layout: default
   }
   .home-link {
     font-weight: 500;
-  }
-  @media (max-width: 576px) {
-    /* Keep all the social icons on one line on phones */
-    .social .contact-icons {
-      font-size: 1.6rem !important;
-    }
-    .social .contact-icons a {
-      margin: 0 0.15rem;
-    }
   }
 </style>
