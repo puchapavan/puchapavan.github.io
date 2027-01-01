@@ -3,7 +3,9 @@ layout: default
 ---
 {% comment %}
   Local layout: al_folio_core's about layout, plus the mentorship section below the
-  social icons. Edit their text in _data/home.yml.
+  social icons. Edit the text in _data/home.yml.
+  The styles stay in this file because main.css keeps the same ?v= tag after Sass edits,
+  so returning visitors would get the new page with their old cached styles.
 {% endcomment %}
 <div class="post">
   <header class="post-header">
@@ -103,3 +105,51 @@ layout: default
     {% endif %}
   </article>
 </div>
+
+<style>
+  .home-sections section {
+    margin-top: 3.5rem;
+  }
+  .home-sections h2 {
+    margin: 0 0 1.25rem;
+    font-size: 1.6rem;
+  }
+  .home-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+    gap: 1rem;
+  }
+  .home-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 1.25rem;
+    border: 1px solid var(--global-divider-color);
+    border-radius: 8px;
+    background: var(--global-card-bg-color);
+  }
+  .home-card h3 {
+    margin: 0 0 0.5rem;
+    font-size: 1.1rem;
+    line-height: 1.35;
+  }
+  .home-card p {
+    margin-bottom: 1rem;
+    font-size: 0.95rem;
+  }
+  .home-card .home-link {
+    margin-top: auto;
+  }
+  .home-link {
+    font-weight: 500;
+  }
+  @media (max-width: 576px) {
+    /* Keep all the social icons on one line on phones */
+    .social .contact-icons {
+      font-size: 1.6rem !important;
+    }
+    .social .contact-icons a {
+      margin: 0 0.15rem;
+    }
+  }
+</style>
