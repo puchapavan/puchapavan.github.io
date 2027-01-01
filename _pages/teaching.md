@@ -7,6 +7,15 @@ nav: true
 nav_order: 3
 ---
 
+## Subjects taught
+
+**Assistant Professor, AI & ML**, Srinivas Institute of Engineering and Technology (May to November 2025)
+
+- **Artificial Intelligence (AI):** theory and lab
+- **Advanced Data Structures and Algorithms (ADSA):** theory and lab
+
+## Study material
+
 <div class="row align-items-center mt-3">
   <div class="col-sm-3 mb-3">
     <a href="{{ '/assets/pdf/teaching/ADSA_Students_Companion.pdf' | relative_url }}">

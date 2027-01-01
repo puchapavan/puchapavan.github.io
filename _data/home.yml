@@ -7,7 +7,7 @@ mentorship:
   form: https://docs.google.com/forms/d/e/1FAIpQLSfIVpEaQ4Ueh04Z8Sneg2zYtDwMwy-eId9UXxxDf7t_0u_rrA/viewform?usp=pp_url&entry.1065046570=
   items:
     - title: 1-on-1 mentorship
-      text: Personal guidance on core CSE subjects and planning your GATE preparation.
+      text: Personal guidance on AI, ADSA and other core CSE subjects, and planning your GATE preparation.
       action: Request a session
       choice: 1-on-1 mentorship
     - title: Project and research guidance
